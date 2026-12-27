@@ -33,6 +33,23 @@ APK файловете са прикачени към [GitHub Release „Без�
 
 Пълното описание на декларациите и бележките за публикуване е в [`privacy/README.md`](privacy/README.md).
 
+## Линкове за Google Play Console
+
+Политиките за поверителност се публикуват като сайт чрез GitHub Pages (папка `docs/`).
+Пълният списък за копиране е в [`PLAY-CONSOLE-LINKS.md`](PLAY-CONSOLE-LINKS.md).
+
+| Приложение | URL за Google Play Console |
+|---|---|
+| Car Sensor Guide | https://rangel64603.github.io/Rangel64603/privacy/car-sensor-guide.html |
+| Латинските изрази в правото | https://rangel64603.github.io/Rangel64603/privacy/latin-legal-expressions.html |
+| Превод на древни текстове | https://rangel64603.github.io/Rangel64603/privacy/ancient-texts.html |
+| Приложение за събирачите на трюфели | https://rangel64603.github.io/Rangel64603/privacy/truffle-collectors.html |
+| Термо Бележник | https://rangel64603.github.io/Rangel64603/privacy/thermal-notebook.html |
+| Точки на отпускане | https://rangel64603.github.io/Rangel64603/privacy/release-points.html |
+| USB осцилоскоп и генератор | https://rangel64603.github.io/Rangel64603/privacy/usb-scope-generator.html |
+
+Начална страница на сайта: https://rangel64603.github.io/Rangel64603/
+
 ## Важно
 
 - Декларациите **не са подписани** — имат ред за подпис и дата.
