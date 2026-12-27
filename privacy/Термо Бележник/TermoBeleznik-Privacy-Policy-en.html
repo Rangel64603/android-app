@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Thermal Notebook</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #0b1220; color: #e9eef6;
+         font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+         line-height: 1.65; }
+  main { max-width: 860px; margin: 0 auto; padding: 40px 22px 72px; }
+  h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 .4rem; color: #fff; }
+  h2 { font-size: 1.2rem; margin-top: 2rem; color: #ffb066; }
+  p, li { color: #cbd5e5; }
+  strong { color: #fff; }
+  code { background: #172235; color: #8fe5f2; padding: .1em .35em;
+          border-radius: 4px; font-size: .92em; }
+  ul { padding-left: 1.35rem; }
+  hr { border: 0; border-top: 1px solid #283449; margin: 2rem 0; }
+  footer { margin-top: 3rem; color: #8fa0b8; font-size: .9rem; }
+  a { color: #8fe5f2; }
+</style>
+</head>
+<body>
+<main>
+<h1>Privacy Policy</h1>
+<p><strong>Thermal Notebook</strong><br />
+Policy version: 1.0<br />
+Effective date: 19 December 2026</p>
+
+<h2>1. Scope</h2>
+<p>This policy describes how the “Thermal Notebook” application (the “app”)
+handles your personal data. The app is designed not to collect, store on a
+server or distribute personal data or location information.</p>
+
+<h2>2. Data we do NOT collect</h2>
+<p>The app does NOT collect or transmit:</p>
+<ul>
+<li>names, email addresses, phone numbers, contacts or accounts;</li>
+<li>location (GPS, cell towers, Wi-Fi location);</li>
+<li>photos, videos, thermograms or other files to a server;</li>
+<li>advertising identifiers, device identifiers or tracking cookies;</li>
+<li>usage statistics, diagnostics or analytics.</li>
+</ul>
+<p>The app contains no ads, analytics SDKs, cloud services, built-in browsers or
+tracking libraries. It does not require registration and has no user profiles.</p>
+
+<h2>3. Permissions</h2>
+<p>The user-facing permission declared in the manifest is <code>CAMERA</code>. It is
+used only to show a visual preview and take photos when you open the “Camera”
+section and grant consent.</p>
+<p>AndroidX automatically adds an internal signature-level permission
+(<code>DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code>) to protect dynamic broadcast
+receivers. It is not requested from the user, is not shown at installation and
+does not give access to personal data, location or the internet.</p>
+<p>The app does NOT declare permissions for:</p>
+<ul>
+<li>internet (<code>INTERNET</code>);</li>
+<li>location (<code>ACCESS_FINE_LOCATION</code> / <code>ACCESS_COARSE_LOCATION</code>);</li>
+<li>microphone, contacts, calendar, SMS or phone calls;</li>
+<li>broad access to photos or files (<code>READ_EXTERNAL_STORAGE</code>, etc.);</li>
+<li>accounts or background activity.</li>
+</ul>
+<p>When you choose a thermographic image, access to that particular file is
+granted by the system file picker (Storage Access Framework) and applies only
+to the selected file. The app does not get access to your entire gallery.</p>
+
+<h2>4. Camera and photos</h2>
+<p>Camera frames are processed on the device. A photo is saved to the app’s
+private folder only when you tap “Save” on the preview screen. If you tap
+“Delete” or close the preview without confirming, the temporary file is
+deleted.</p>
+<p>The built-in camera of the phone does not measure temperature. The app does not
+assign temperature values to ordinary photos.</p>
+
+<h2>5. Thermographic images</h2>
+<p>Thermographic images that you select are decoded and analyzed locally. The
+original file is not modified and is never uploaded anywhere. If you save a
+result, a new image is created without GPS or other metadata from the original
+file.</p>
+<p>The analysis shows a relative thermal index (0–100) against the color palette.
+It is not a temperature in °C, is not a medical or professional diagnostic
+tool and does not by itself prove a defect.</p>
+
+<h2>6. Storage and deletion</h2>
+<p>Photos and results are kept in the app’s private folder on the device. They
+are not automatically transferred to the system gallery or to other apps.</p>
+<p>You can:</p>
+<ul>
+<li>view, export or delete each individual file;</li>
+<li>delete temporary frames without saving them;</li>
+<li>uninstall the app, which removes its private folder.</li>
+</ul>
+<p>If you use “Export”, a copy is saved to the system gallery
+(<code>Pictures/TermoBeleznik</code>) and from then on is managed by the system and the apps
+you use with it. “Share” passes the file only to the app you choose. After
+that, the recipient’s privacy policy applies.</p>
+<p>Backup and transfer to another device are disabled in the app’s settings.</p>
+
+<h2>7. Children</h2>
+<p>The app is not directed at children and does not collect personal data from
+anyone, including children.</p>
+
+<h2>8. Changes</h2>
+<p>If functionality or privacy practices change, the updated policy will be
+published in the app with a new date and version. A notice will be shown for
+significant changes.</p>
+
+<h2>9. Contact</h2>
+<p>Privacy questions can be sent using the contact details published on the app’s
+Google Play page (when the app is published there).</p>
+<footer>Thermal Notebook · Privacy Policy · version 1.0 · 19 December 2026</footer>
+</main>
+</body>
+</html>
