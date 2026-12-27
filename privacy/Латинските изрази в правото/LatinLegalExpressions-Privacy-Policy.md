@@ -10,7 +10,7 @@
 
 ## 1. Обхват
 
-Латинските изрази в правото е офлайн справочник с латински правни изрази, преводи и произношение. Тази политика описва как приложението обработва данни и важи както за приложението, така и за обявата му в Google Play.
+Латинските изрази в правото е офлайн справочник с латински правни изрази, преводи и произношение. Тази политика описва как приложението обработва данни и важи както за приложението, така и за обявите му в Google Play и App Store.
 
 ## 2. Лични данни, които не събираме
 
@@ -18,7 +18,7 @@
 
 ## 3. Данни, съхранени на устройството
 
-Приложението пази само любимите ви изрази и локалните настройки в личното пространство за приложението на устройството. Те не се изпращат към разработчика или трети страни. Ако е включено резервното копиране на Android, операционната система може да копира тези данни в личния ви Google акаунт; разработчикът няма достъп до тях. Изтриват се при изчистване на данните на приложението или деинсталиране.
+Приложението пази само любимите ви изрази и локалните настройки в личното пространство за приложението на устройството. Те не се изпращат към разработчика или трети страни. Ако е включено резервното копиране на устройството (Google Drive или iCloud), операционната система може да копира тези данни в личния ви облачен акаунт; разработчикът няма достъп до тях. Изтриват се при изчистване на данните на приложението или деинсталиране.
 
 ## 4. Разрешения и достъп до мрежа
 
@@ -34,7 +34,7 @@
 
 ## 7. Промени в политиката
 
-Ако тази политика се промени, ще актуализираме текста в приложението и обявата в Google Play. Датата на влизане в сила по-горе показва последната версия.
+Ако тази политика се промени, ще актуализираме текста в приложението и обявите в Google Play и App Store. Датата на влизане в сила по-горе показва последната версия.
 
 ## 8. Контакт
 
@@ -54,7 +54,7 @@
 
 ## 1. Scope
 
-Latin Expressions in Law is an offline reference of Latin legal expressions, translations and pronunciation. This policy explains how the app handles data and applies both to the app and to its Google Play listing.
+Latin Expressions in Law is an offline reference of Latin legal expressions, translations and pronunciation. This policy explains how the app handles data and applies both to the app and to its listings on Google Play and the App Store.
 
 ## 2. Personal data we do not collect
 
@@ -62,7 +62,7 @@ The app does not collect, transmit or share personal data such as your name, ema
 
 ## 3. Data stored on your device
 
-The app stores only your favorite expressions and local settings in the app's private storage on the device. They are not sent to the developer or to third parties. If Android backup is enabled, the operating system may copy this data to your own Google account; the developer has no access to it. It is deleted when you clear the app's data or uninstall the app.
+The app stores only your favorite expressions and local settings in the app's private storage on the device. They are not sent to the developer or to third parties. If device backup is enabled, the operating system may copy this data to your own cloud account (Google Drive or iCloud); the developer has no access to it. It is deleted when you clear the app's data or uninstall the app.
 
 ## 4. Permissions and network access
 
@@ -78,7 +78,7 @@ The app is not directed to children and does not collect personal data from anyo
 
 ## 7. Changes to this policy
 
-If this policy changes, we will update the text in the app and in the Google Play listing. The effective date above shows the latest version.
+If this policy changes, we will update the text in the app and in its Google Play and App Store listings. The effective date above shows the latest version.
 
 ## 8. Contact
 

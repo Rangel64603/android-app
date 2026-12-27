@@ -42,12 +42,12 @@ ff58e080f1fb2530aefa3fd1b87576bbb1e835bf963d601e89564566a59741bd  TermoBeleznik-
 ec78514fe6269750be0852c252f40d71ffd1c6dad584202701cddea40cbb9fbe  UsbScopeGen-v1.0.1-release.apk
 ```
 
-## Линкове за Google Play Console
+## Линкове за Google Play Console и App Store
 
-Политиките за поверителност се публикуват като сайт чрез GitHub Pages (папка `docs/`).
+Политиките за поверителност се публикуват като сайт чрез GitHub Pages (папка `docs/`) и са store-neutral (Google Play и App Store).
 Пълният списък за копиране е в [`PLAY-CONSOLE-LINKS.md`](PLAY-CONSOLE-LINKS.md).
 
-| Приложение | URL за Google Play Console |
+| Приложение | URL за Google Play Console / App Store Connect |
 |---|---|
 | Car Sensor Guide | https://rangel64603.github.io/android-app/privacy/car-sensor-guide.html |
 | Латинските изрази в правото | https://rangel64603.github.io/android-app/privacy/latin-legal-expressions.html |

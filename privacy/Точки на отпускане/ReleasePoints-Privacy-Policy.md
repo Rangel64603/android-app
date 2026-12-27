@@ -28,11 +28,11 @@ sends your speech to your device's speech recognition service to detect commands
 pause, next or finish. The app itself does not record, store or transmit audio. Availability
 and offline support depend on the speech recognition service installed on your device.
 
-## 4. Purchases (Google Play Billing)
+## 4. Purchases (Google Play Billing / App Store In-App Purchase)
 
-If you make a purchase or subscribe through Google Play, the transaction is processed entirely by **Google Play**. The app does not collect or see your card or payment details. It only receives the purchase status and an order identifier from Google Play in order to unlock content.
+If you make a purchase or subscribe through Google Play or the App Store, the transaction is processed entirely by **Google Play** or **Apple**, respectively. The app does not collect or see your card or payment details. It only receives the purchase status and an order identifier from the store in order to unlock content.
 
-Google Play Billing is provided by Google LLC; its data practices are described in the Google Payments Privacy Notice. The app itself does not store your payment information.
+Google Play Billing is provided by Google LLC and App Store In-App Purchase by Apple Inc.; their data practices are described in the Google Payments Privacy Notice and Apple's Privacy Policy, respectively. The app itself does not store your payment information.
 
 ## 5. Children
 

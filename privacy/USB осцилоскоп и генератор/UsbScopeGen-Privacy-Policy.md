@@ -10,7 +10,7 @@
 
 ## 1. Обхват
 
-USB осцилоскоп и генератор е офлайн Android приложение, което превръща телефона в осцилоскоп и генератор на сигнали, свързани през USB. Тази политика описва как приложението обработва данни и важи както за приложението, така и за обявата му в Google Play.
+USB осцилоскоп и генератор е офлайн Android приложение, което превръща телефона в осцилоскоп и генератор на сигнали, свързани през USB. Тази политика описва как приложението обработва данни и важи както за приложението, така и за обявите му в Google Play и App Store.
 
 ## 2. Данни, които не събираме
 
@@ -36,7 +36,7 @@ USB осцилоскоп и генератор е офлайн Android прил�
 
 ## 7. Промени в политиката
 
-Ако тази политика се промени, ще актуализираме текста в приложението и обявата в Google Play. Датата на влизане в сила по-горе показва последната версия.
+Ако тази политика се промени, ще актуализираме текста в приложението и обявите в Google Play и App Store. Датата на влизане в сила по-горе показва последната версия.
 
 ## 8. Контакт
 
@@ -56,7 +56,7 @@ USB осцилоскоп и генератор е офлайн Android прил�
 
 ## 1. Scope
 
-USB Scope & Generator is an offline Android app that turns a phone into an oscilloscope and signal generator connected over USB. This policy explains how the app handles data and applies both to the app and to its Google Play listing.
+USB Scope & Generator is an offline Android app that turns a phone into an oscilloscope and signal generator connected over USB. This policy explains how the app handles data and applies both to the app and to its listings on Google Play and the App Store.
 
 ## 2. Data we do not collect
 
@@ -64,7 +64,7 @@ The app is fully offline. It has no Internet permission, no network code, no acc
 
 ## 3. Local settings
 
-Only the selected language, divider ratio, calibration factor and simulation switch are stored in the app's private settings on this device; these settings are excluded from Android backup.
+Only the selected language, divider ratio, calibration factor and simulation switch are stored in the app's private settings on this device; these settings are excluded from device backup (Google Drive or iCloud).
 
 ## 4. USB access and permissions
 
@@ -82,7 +82,7 @@ The app is not directed to children and does not collect personal data from anyo
 
 ## 7. Changes to this policy
 
-If this policy changes, we will update the text in the app and in the Google Play listing. The effective date above shows the latest version.
+If this policy changes, we will update the text in the app and in its Google Play and App Store listings. The effective date above shows the latest version.
 
 ## 8. Contact
 
