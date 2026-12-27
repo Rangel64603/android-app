@@ -5,13 +5,13 @@ Free Android apps and privacy declarations.
 
 ## Безплатни приложения / Free apps
 
-APK файловете са прикачени към [GitHub Release „Безплатни приложения — 27.12.2026“](https://github.com/Rangel64603/android-apps/releases/tag/free-apps-2026-12-27).
+APK файловете са прикачени към [GitHub Release „Безплатни приложения — 27.12.2026“](https://github.com/Rangel64603/android-app/releases/tag/free-apps-2026-12-27).
 
 | Приложение | Пакет | Версия | APK |
 |---|---|---|---|
-| Превод на древни текстове / Ancient Texts | `com.ancienttexts.translator` | 1.2.1 | [AncientTexts-v1.2.1.apk](https://github.com/Rangel64603/android-apps/releases/download/free-apps-2026-12-27/AncientTexts-v1.2.1.apk) |
-| Термо Бележник / Thermal Notebook | `bg.termobeleznik.app` | 1.1.0 | [TermoBeleznik-v1.1.0.apk](https://github.com/Rangel64603/android-apps/releases/download/free-apps-2026-12-27/TermoBeleznik-v1.1.0.apk) |
-| USB осцилоскоп и генератор / USB Scope & Generator | `bg.usbscope.app` | 1.0.1 | [UsbScopeGen-v1.0.1-release.apk](https://github.com/Rangel64603/android-apps/releases/download/free-apps-2026-12-27/UsbScopeGen-v1.0.1-release.apk) |
+| Превод на древни текстове / Ancient Texts | `com.ancienttexts.translator` | 1.2.1 | [AncientTexts-v1.2.1.apk](https://github.com/Rangel64603/android-app/releases/download/free-apps-2026-12-27/AncientTexts-v1.2.1.apk) |
+| Термо Бележник / Thermal Notebook | `bg.termobeleznik.app` | 1.1.0 | [TermoBeleznik-v1.1.0.apk](https://github.com/Rangel64603/android-app/releases/download/free-apps-2026-12-27/TermoBeleznik-v1.1.0.apk) |
+| USB осцилоскоп и генератор / USB Scope & Generator | `bg.usbscope.app` | 1.0.1 | [UsbScopeGen-v1.0.1-release.apk](https://github.com/Rangel64603/android-app/releases/download/free-apps-2026-12-27/UsbScopeGen-v1.0.1-release.apk) |
 
 > Забележка: за USB осцилоскоп и генератор последният наличен APK е v1.0.1; v1.0.2 съществува само като AAB (за Google Play).
 
@@ -40,15 +40,15 @@ APK файловете са прикачени към [GitHub Release „Без�
 
 | Приложение | URL за Google Play Console |
 |---|---|
-| Car Sensor Guide | https://rangel64603.github.io/android-apps/privacy/car-sensor-guide.html |
-| Латинските изрази в правото | https://rangel64603.github.io/android-apps/privacy/latin-legal-expressions.html |
-| Превод на древни текстове | https://rangel64603.github.io/android-apps/privacy/ancient-texts.html |
-| Приложение за събирачите на трюфели | https://rangel64603.github.io/android-apps/privacy/truffle-collectors.html |
-| Термо Бележник | https://rangel64603.github.io/android-apps/privacy/thermal-notebook.html |
-| Точки на отпускане | https://rangel64603.github.io/android-apps/privacy/release-points.html |
-| USB осцилоскоп и генератор | https://rangel64603.github.io/android-apps/privacy/usb-scope-generator.html |
+| Car Sensor Guide | https://rangel64603.github.io/android-app/privacy/car-sensor-guide.html |
+| Латинските изрази в правото | https://rangel64603.github.io/android-app/privacy/latin-legal-expressions.html |
+| Превод на древни текстове | https://rangel64603.github.io/android-app/privacy/ancient-texts.html |
+| Приложение за събирачите на трюфели | https://rangel64603.github.io/android-app/privacy/truffle-collectors.html |
+| Термо Бележник | https://rangel64603.github.io/android-app/privacy/thermal-notebook.html |
+| Точки на отпускане | https://rangel64603.github.io/android-app/privacy/release-points.html |
+| USB осцилоскоп и генератор | https://rangel64603.github.io/android-app/privacy/usb-scope-generator.html |
 
-Начална страница на сайта: https://rangel64603.github.io/android-apps/
+Начална страница на сайта: https://rangel64603.github.io/android-app/
 
 ## Важно
 
@@ -58,4 +58,4 @@ APK файловете са прикачени към [GitHub Release „Без�
 
 ## English
 
-Free Android apps (Ancient Texts, Thermal Notebook, USB Scope & Generator) are distributed as APK assets in the [GitHub Release](https://github.com/Rangel64603/android-apps/releases/tag/free-apps-2026-12-27). Bilingual privacy declarations and privacy policies for all seven apps are available in the [`privacy/`](privacy/) folder in HTML, PDF, DOCX and Markdown.
+Free Android apps (Ancient Texts, Thermal Notebook, USB Scope & Generator) are distributed as APK assets in the [GitHub Release](https://github.com/Rangel64603/android-app/releases/tag/free-apps-2026-12-27). Bilingual privacy declarations and privacy policies for all seven apps are available in the [`privacy/`](privacy/) folder in HTML, PDF, DOCX and Markdown.
