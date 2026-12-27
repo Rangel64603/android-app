@@ -2,11 +2,11 @@
 
 **Приложение:** Превод на древни текстове  
 **Пакет:** `com.ancienttexts.translator`  
-**Версия:** 1.2.0 (versionCode 4)  
-**В сила от:** 20.12.2026  
+**Версия:** 1.2.1 (Android versionCode 5 · iOS build 1)  
+**В сила от:** 27.12.2026  
 **Контакт:** Rangel.Strashimirov@gmail.com
 
-> Документът е извлечен от екрана „Поверителност“ в приложението (версия 1.2.0). Английската версия е превод на същото съдържание.
+> Документът е извлечен от екрана „Поверителност“ в приложението (версия 1.2.1). Английската версия е превод на същото съдържание. Политиката се отнася за Android и iOS версията.
 
 ## 1. Вашите текстове остават ваши
 
@@ -38,6 +38,7 @@
 - Записите остават, докато не ги изтриете. Няма срок на съхранение и няма автоматично изчистване.
 - Можете да изтриете отделен запис или целия архив, както и да експортирате архива.
 - Споделянето става само по ваша команда.
+- В iOS архивът и настройките се пазят в личната папка Application Support и са изключени от iCloud backup.
 
 ## 6. Разрешения и достъп
 
@@ -45,6 +46,7 @@
 - Няма `INTERNET`, достъп до геолокация, контакти, микрофон, широк достъп до файлове или акаунти.
 - При избор на изображение от галерията достъпът е само до избрания файл.
 - Заснетите изображения се обработват временно и се изтриват.
+- В iOS достъпът до камерата се иска само при сканиране; системният избор на снимки дава достъп само до избраното изображение. Приложението не получава достъп до цялата галерия.
 
 ## 7. Деца
 
@@ -64,11 +66,11 @@
 
 **App:** Ancient Texts  
 **Package:** `com.ancienttexts.translator`  
-**Version:** 1.2.0 (versionCode 4)  
-**Effective date:** 20.12.2026  
+**Version:** 1.2.1 (Android versionCode 5 · iOS build 1)  
+**Effective date:** 27.12.2026  
 **Contact:** Rangel.Strashimirov@gmail.com
 
-> This document was extracted from the Privacy screen in the app (version 1.2.0). The English text is a translation of the same content.
+> This document was extracted from the Privacy screen in the app (version 1.2.1). The English text is a translation of the same content. The policy covers the Android and iOS editions.
 
 ## 1. Your texts stay yours
 
@@ -100,6 +102,7 @@ The app works fully offline. It does not send text to a server and does not use 
 - Records remain until you delete them. There is no retention period and no automatic clearing.
 - You can delete an individual record or the whole archive, and export the archive.
 - Sharing happens only on your command.
+- On iOS the archive and settings are stored in the private Application Support folder and are excluded from iCloud backup.
 
 ## 6. Permissions and access
 
@@ -107,6 +110,7 @@ The app works fully offline. It does not send text to a server and does not use 
 - There is no `INTERNET`, location, contacts, microphone, broad file access or account access.
 - When you choose an image from the gallery, access is limited to the selected file.
 - Captured images are processed temporarily and deleted.
+- On iOS camera access is requested only when scanning; the system photo picker provides only the selected image. The app does not get access to the whole library.
 
 ## 7. Children
 
