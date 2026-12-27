@@ -33,6 +33,15 @@ APK файловете са прикачени към [GitHub Release „Без�
 
 Пълното описание на декларациите и бележките за публикуване е в [`privacy/README.md`](privacy/README.md).
 
+
+## SHA-256 на APK файловете
+
+```
+f179f937042612e21d6bb8c9ee26f7f2fe458e2b000eb1a1a73b2dc6c9cc9b30  AncientTexts-v1.2.1.apk
+ff58e080f1fb2530aefa3fd1b87576bbb1e835bf963d601e89564566a59741bd  TermoBeleznik-v1.1.0.apk
+ec78514fe6269750be0852c252f40d71ffd1c6dad584202701cddea40cbb9fbe  UsbScopeGen-v1.0.1-release.apk
+```
+
 ## Линкове за Google Play Console
 
 Политиките за поверителност се публикуват като сайт чрез GitHub Pages (папка `docs/`).
