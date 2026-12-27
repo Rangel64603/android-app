@@ -13,7 +13,7 @@ APK файловете са прикачени към [GitHub Release „Без�
 | Термо Бележник / Thermal Notebook | `bg.termobeleznik.app` | 1.1.0 | [TermoBeleznik-v1.1.0.apk](https://github.com/Rangel64603/android-app/releases/download/free-apps-2026-12-27/TermoBeleznik-v1.1.0.apk) |
 | USB осцилоскоп и генератор / USB Scope & Generator | `bg.usbscope.app` | 1.0.1 | [UsbScopeGen-v1.0.1-release.apk](https://github.com/Rangel64603/android-app/releases/download/free-apps-2026-12-27/UsbScopeGen-v1.0.1-release.apk) |
 
-> Забележка: за USB осцилоскоп и генератор последният наличен APK е v1.0.1; v1.0.2 съществува само като AAB (за Google Play).
+> Забележка: за USB осцилоскоп и генератор последният наличен APK е v1.0.1; v1.0.2 съществува само като AAB (за Google Play). iOS изданието (Scope & Generator) използва BLE/Wi‑Fi и има отделен repository.
 
 Приложенията са офлайн, без реклами, без абонамент и без покупки в приложението.
 
@@ -44,7 +44,7 @@ ec78514fe6269750be0852c252f40d71ffd1c6dad584202701cddea40cbb9fbe  UsbScopeGen-v1
 
 ## Линкове за Google Play Console и App Store
 
-Политиките за поверителност се публикуват като сайт чрез GitHub Pages (папка `docs/`) и са store-neutral (Google Play и App Store). Страниците на Термо Бележник и Ancient Texts описват и Android, и iOS версията.
+Политиките за поверителност се публикуват като сайт чрез GitHub Pages (папка `docs/`) и са store-neutral (Google Play и App Store). Страниците на Термо Бележник, Ancient Texts и USB Scope & Generator / Scope & Generator описват и Android, и iOS версията.
 Пълният списък за копиране е в [`PLAY-CONSOLE-LINKS.md`](PLAY-CONSOLE-LINKS.md).
 
 | Приложение | URL за Google Play Console / App Store Connect |
@@ -55,7 +55,7 @@ ec78514fe6269750be0852c252f40d71ffd1c6dad584202701cddea40cbb9fbe  UsbScopeGen-v1
 | Приложение за събирачите на трюфели | https://rangel64603.github.io/android-app/privacy/truffle-collectors.html |
 | Термо Бележник | https://rangel64603.github.io/android-app/privacy/thermal-notebook.html |
 | Точки на отпускане | https://rangel64603.github.io/android-app/privacy/release-points.html |
-| USB осцилоскоп и генератор | https://rangel64603.github.io/android-app/privacy/usb-scope-generator.html |
+| USB осцилоскоп и генератор / Scope & Generator (iOS) | https://rangel64603.github.io/android-app/privacy/usb-scope-generator.html |
 
 Начална страница на сайта: https://rangel64603.github.io/android-app/
 
@@ -67,4 +67,4 @@ ec78514fe6269750be0852c252f40d71ffd1c6dad584202701cddea40cbb9fbe  UsbScopeGen-v1
 
 ## English
 
-Free Android apps (Ancient Texts, Thermal Notebook, USB Scope & Generator) are distributed as APK assets in the [GitHub Release](https://github.com/Rangel64603/android-app/releases/tag/free-apps-2026-12-27). Bilingual privacy declarations and privacy policies for all seven apps are available in the [`privacy/`](privacy/) folder in HTML, PDF, DOCX and Markdown. The Thermal Notebook and Ancient Texts policy pages cover both the Android and iOS editions.
+Free Android apps (Ancient Texts, Thermal Notebook, USB Scope & Generator) are distributed as APK assets in the [GitHub Release](https://github.com/Rangel64603/android-app/releases/tag/free-apps-2026-12-27). Bilingual privacy declarations and privacy policies for all seven apps are available in the [`privacy/`](privacy/) folder in HTML, PDF, DOCX and Markdown. The Thermal Notebook, Ancient Texts and USB Scope & Generator / Scope & Generator policy pages cover both the Android and iOS editions.
