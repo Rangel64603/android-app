@@ -14,7 +14,7 @@
 | Термо Бележник / Thermal Notebook | `bg.termobeleznik.app` | 1.1.0 (versionCode 2) | `Термо Бележник/` | Офлайн; единствено разрешение `CAMERA`; снимките и термограмите се обработват на устройството. |
 | Латинските изрази в правото / Latin Expressions in Law | `com.latinlegal.app` | 1.0.1 (versionCode 2) | `Латинските изрази в правото/` | Офлайн; без интернет; любими изрази и настройки се пазят локално. |
 | Превод на древни текстове / Ancient Texts | `com.ancienttexts.translator` | 1.2.0 (versionCode 4) | `Превод на древни текстове/` | Офлайн OCR и превод; `CAMERA`; преводите се пазят в частна база данни на устройството. |
-| USB осцилоскоп и генератор / USB Scope & Generator | `bg.usbscope.app` | 1.0.0 (versionCode 1) | `USB осцилоскоп и генератор/` | Офлайн; без интернет и потребителски разрешения; USB Host за връзка със сонда; локални настройки. |
+| USB осцилоскоп и генератор / USB Scope & Generator | `bg.usbscope.app` | Android 1.0.0 (versionCode 1) · iOS 1.0.2 (build 1) | `USB осцилоскоп и генератор/` | Android: офлайн, USB Host. iOS: Bluetooth LE / Wi‑Fi към локална сонда; без интернет; локални настройки. |
 
 ## Формати на декларациите
 
@@ -46,7 +46,7 @@
 | Термо Бележник | `TermoBeleznik-Privacy-Policy-bg.html`, `TermoBeleznik-Privacy-Policy-en.html` | Копирани от `infrared camera/dist/privacy-policy.html` и `infrared camera/dist/privacy-policy-en.html`. |
 | Латинските изрази в правото | `LatinLegalExpressions-Privacy-Policy.md` | Нямаше съществуваща политика в проекта или APK; изготвена от декларацията и манифеста. |
 | Превод на древни текстове | `AncientTexts-Privacy-Policy.md` | Извлечена от екрана „Поверителност“ в приложението; английската част е превод. |
-| USB осцилоскоп и генератор | `UsbScopeGen-Privacy-Policy.md`, `UsbScopeGen-Privacy-Policy.html` | Извлечена от наръчника в приложението (раздел „Поверителност и работа офлайн“). HTML версията е готова за публикуване на HTTPS URL. |
+| USB осцилоскоп и генератор / Scope & Generator | `UsbScopeGen-Privacy-Policy.md`, `UsbScopeGen-Privacy-Policy.html` | Покрива Android (USB) и iOS (BLE/Wi‑Fi издание Scope & Generator). HTML версията е готова за публикуване на HTTPS URL. |
 
 Политиките са в оригиналния си формат (HTML или Markdown). За публикуване в Google Play или App Store политиката трябва да е достъпна на публичен HTTPS адрес.
 
