@@ -44,7 +44,7 @@ ec78514fe6269750be0852c252f40d71ffd1c6dad584202701cddea40cbb9fbe  UsbScopeGen-v1
 
 ## Линкове за Google Play Console и App Store
 
-Политиките за поверителност се публикуват като сайт чрез GitHub Pages (папка `docs/`) и са store-neutral (Google Play и App Store).
+Политиките за поверителност се публикуват като сайт чрез GitHub Pages (папка `docs/`) и са store-neutral (Google Play и App Store). Страницата на Термо Бележник описва и Android, и iOS версията (камера + Photos add-only на iOS).
 Пълният списък за копиране е в [`PLAY-CONSOLE-LINKS.md`](PLAY-CONSOLE-LINKS.md).
 
 | Приложение | URL за Google Play Console / App Store Connect |
@@ -67,4 +67,4 @@ ec78514fe6269750be0852c252f40d71ffd1c6dad584202701cddea40cbb9fbe  UsbScopeGen-v1
 
 ## English
 
-Free Android apps (Ancient Texts, Thermal Notebook, USB Scope & Generator) are distributed as APK assets in the [GitHub Release](https://github.com/Rangel64603/android-app/releases/tag/free-apps-2026-12-27). Bilingual privacy declarations and privacy policies for all seven apps are available in the [`privacy/`](privacy/) folder in HTML, PDF, DOCX and Markdown.
+Free Android apps (Ancient Texts, Thermal Notebook, USB Scope & Generator) are distributed as APK assets in the [GitHub Release](https://github.com/Rangel64603/android-app/releases/tag/free-apps-2026-12-27). Bilingual privacy declarations and privacy policies for all seven apps are available in the [`privacy/`](privacy/) folder in HTML, PDF, DOCX and Markdown. The Thermal Notebook policy page covers both the Android and iOS editions.

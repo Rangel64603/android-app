@@ -28,7 +28,7 @@
 <h1>Privacy Policy</h1>
 <p><strong>Thermal Notebook</strong><br />
 Policy version: 1.0<br />
-Effective date: 19 December 2026</p>
+Effective date: 27 December 2026</p>
 
 <h2>1. Scope</h2>
 <p>This policy describes how the “Thermal Notebook” application (the “app”)
@@ -48,24 +48,30 @@ server or distribute personal data or location information.</p>
 tracking libraries. It does not require registration and has no user profiles.</p>
 
 <h2>3. Permissions</h2>
-<p>The user-facing permission declared in the manifest is <code>CAMERA</code>. It is
-used only to show a visual preview and take photos when you open the “Camera”
+<p>On Android, the user-facing permission declared in the manifest is <code>CAMERA</code>.
+It is used only to show a visual preview and take photos when you open the “Camera”
 section and grant consent.</p>
 <p>AndroidX automatically adds an internal signature-level permission
 (<code>DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code>) to protect dynamic broadcast
 receivers. It is not requested from the user, is not shown at installation and
 does not give access to personal data, location or the internet.</p>
-<p>The app does NOT declare permissions for:</p>
+<p>On iOS, camera access is used for the same visual inspection and photos. When you
+export a copy, iOS asks for add-only access to your photo library
+(<code>NSPhotoLibraryAddUsageDescription</code>). Thermographic images are selected
+through the system photo picker, which grants access only to the image you choose and
+does not give access to your entire gallery.</p>
+<p>The app does NOT declare or request permissions for:</p>
 <ul>
 <li>internet (<code>INTERNET</code>);</li>
 <li>location (<code>ACCESS_FINE_LOCATION</code> / <code>ACCESS_COARSE_LOCATION</code>);</li>
 <li>microphone, contacts, calendar, SMS or phone calls;</li>
-<li>broad access to photos or files (<code>READ_EXTERNAL_STORAGE</code>, etc.);</li>
+<li>broad access to photos or files (Android <code>READ_EXTERNAL_STORAGE</code>, etc.; iOS does not grant access to the whole photo library);</li>
 <li>accounts or background activity.</li>
 </ul>
-<p>When you choose a thermographic image, access to that particular file is
-granted by the system file picker (Storage Access Framework) and applies only
-to the selected file. The app does not get access to your entire gallery.</p>
+<p>On Android, when you choose a thermographic image, access to that particular file is
+granted by the system file picker (Storage Access Framework). On iOS, the system photo
+picker provides the selected image. In both cases access applies only to the selected
+image and the app does not get access to your entire gallery.</p>
 
 <h2>4. Camera and photos</h2>
 <p>Camera frames are processed on the device. A photo is saved to the app’s
@@ -93,11 +99,16 @@ are not automatically transferred to the system gallery or to other apps.</p>
 <li>delete temporary frames without saving them;</li>
 <li>uninstall the app, which removes its private folder.</li>
 </ul>
-<p>If you use “Export”, a copy is saved to the system gallery
-(<code>Pictures/TermoBeleznik</code>) and from then on is managed by the system and the apps
-you use with it. “Share” passes the file only to the app you choose. After
-that, the recipient’s privacy policy applies.</p>
-<p>Backup and transfer to another device are disabled in the app’s settings.</p>
+<p>If you use “Export”, on Android a copy is saved to the system gallery
+(<code>Pictures/TermoBeleznik</code>); on iOS it is added to the Photos app using add-only
+access. From then on it is managed by the system and the apps you use with it. “Share”
+passes the file only to the app you choose. After that, the recipient’s privacy policy
+applies.</p>
+<p>On Android, backup and transfer of the app’s private data to another device are
+disabled. On iOS, the app’s private photos and settings are stored in its Application
+Support folder and are excluded from iCloud backup. Copies you export to Photos are
+managed by iOS Photos and may be included in your iCloud Photos backup depending on your
+settings.</p>
 
 <h2>7. Children</h2>
 <p>The app is not directed at children and does not collect personal data from
@@ -110,8 +121,9 @@ significant changes.</p>
 
 <h2>9. Contact</h2>
 <p>Privacy questions can be sent using the contact details published on the app’s
-Google Play or App Store page (when the app is published there).</p>
-<footer>Thermal Notebook · Privacy Policy · version 1.0 · 19 December 2026</footer>
+Google Play or App Store page (when the app is published there) or by email at
+<a href="mailto:Rangel.Strashimirov@gmail.com">Rangel.Strashimirov@gmail.com</a>.</p>
+<footer>Thermal Notebook · Privacy Policy · version 1.0 · 27 December 2026</footer>
 </main>
 </body>
 </html>
