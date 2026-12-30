@@ -6,12 +6,12 @@
 | Приложение | Пакет | URL за Google Play Console / App Store Connect |
 |---|---|---|
 | Car Sensor Guide | `com.carsensorguide.app` | https://rangel64603.github.io/android-app/privacy/car-sensor-guide.html |
-| Латинските изрази в правото / Latin Expressions in Law | `com.latinlegal.app` | https://rangel64603.github.io/android-app/privacy/latin-legal-expressions.html |
-| Превод на древни текстове / Ancient Texts | `com.ancienttexts.translator` | https://rangel64603.github.io/android-app/privacy/ancient-texts.html |
-| Приложение за събирачите на трюфели / Truffle Collectors | `com.trufflecollectors.app` | https://rangel64603.github.io/android-app/privacy/truffle-collectors.html |
-| Термо Бележник / Thermal Notebook | `bg.termobeleznik.app` | https://rangel64603.github.io/android-app/privacy/thermal-notebook.html (EN: https://rangel64603.github.io/android-app/privacy/thermal-notebook-en.html) |
-| Точки на отпускане / Release Points | `com.triggerpoints.body` | https://rangel64603.github.io/android-app/privacy/release-points.html |
-| USB осцилоскоп и генератор / USB Scope & Generator | `bg.usbscope.app` | https://rangel64603.github.io/android-app/privacy/usb-scope-generator.html |
+| Latin Expressions in Law | `com.rangelstrashimirov.latinlegalexpressions` | https://rangel64603.github.io/android-app/privacy/latin-legal-expressions.html |
+| Ancient Texts | `com.ancienttexts.translator` | https://rangel64603.github.io/android-app/privacy/ancient-texts.html |
+| Truffle Collectors | `com.trufflecollectors.app` | https://rangel64603.github.io/android-app/privacy/truffle-collectors.html |
+| Thermal Notebook | `bg.termobeleznik.app` | https://rangel64603.github.io/android-app/privacy/thermal-notebook.html (EN: https://rangel64603.github.io/android-app/privacy/thermal-notebook-en.html) |
+| Release Points | `com.triggerpoints.body` | https://rangel64603.github.io/android-app/privacy/release-points.html |
+| USB Scope & Generator | `bg.usbscope.app` | https://rangel64603.github.io/android-app/privacy/usb-scope-generator.html |
 
 Начална страница: https://rangel64603.github.io/android-app/
 
